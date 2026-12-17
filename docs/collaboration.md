@@ -1,1 +1,3 @@
-# CollaborationrnrnCollaboration requires adaptability, trust, and continuous alignment among team members.rn
+# Collaboration
+
+Collaboration requires adaptability, trust, and continuous alignment among team members.
